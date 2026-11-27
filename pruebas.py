@@ -194,7 +194,7 @@ def main():
     _, th = pruebas_historicas()
     _, tc = pruebas_controladas()
     print("\n\n".join(th)); print("\n"); print("\n\n".join(tc))
-    print(f"\nEvidencia guardada en {OUT}")
+    print("\nEvidencia guardada en resultados/")
 
 
 if __name__ == "__main__":
