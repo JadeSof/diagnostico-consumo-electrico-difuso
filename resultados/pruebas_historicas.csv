@@ -1,0 +1,4 @@
+﻿Caso,Corte,Cambio de corte,Hora objetivo,P10,P50,P90,Consumo habitual,Lectura real,Exceso %,Amplitud %,Prioridad,Nivel,Reglas activadas,Última lectura,Error Chronos (Wh),Error última lectura (Wh)
+H1 · Mañana,15/02/2016 06:50,sin cambio,15/02/2016 07:00,25.48,37.65,52.72,50.0,70.0,0.0,54.48,17.69,baja,bajo/estrecha (w=0.18→10); bajo/media (w=0.61→20),30.0,32.35,40.0
+H2 · Mediodía,15/03/2016 13:50,sin cambio,15/03/2016 14:00,40.63,53.59,106.19,70.0,50.0,0.0,93.65,24.0,baja,bajo/media (w=0.41→20); bajo/amplia (w=0.27→30),50.0,3.59,0.0
+H3 · Tarde,15/04/2016 18:40,sin cambio,15/04/2016 18:50,59.67,111.31,258.99,125.0,100.0,0.0,159.46,30.0,baja,bajo/amplia (w=1.00→30),100.0,11.31,0.0

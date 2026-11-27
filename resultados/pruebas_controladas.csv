@@ -1,0 +1,7 @@
+﻿Caso,P10/P50/P90,Referencia,Exceso %,Amplitud %,Esperado,Obtenido,Recomendaciones activas,Pendientes,Resultado
+C1 · Consumo habitual,56/80/104,80,0.0,60.0,20.00 (baja),20.00 (baja),—,—,OK
+C2 · Exceso,96/120/144,80,50.0,60.0,55.00 (media),55.00 (media),CFE-AC-02 (1.00); CFE-AC-01 (0.50),CFE-AC-03: ¿Hace cuántos días se limpió el filtro del aire acondicionado?,OK
+C3 · Exceso y banda amplia,96/144/176,80,80.0,100.0,91.15 (alta),91.15 (alta),—,—,OK
+C4 · Dato desconocido,96/120/144,80,50.0,60.0,55.00 (media),55.00 (media),CFE-AC-01 (0.50),CFE-AC-02: ¿Hay alguien en la habitación donde está encendido el aire acondicionado?; CFE-AC-03: ¿Hace cuántos días se limpió el filtro del aire acondicionado?,OK
+C5 · Sin referencia,96/120/144,sin dato,,,sin calcular,sin calcular,—,—,OK
+C6 · Traslape,96/96/132,80,20.0,45.0,29.73 (baja),29.73 (baja),—,—,OK

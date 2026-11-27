@@ -1,0 +1,129 @@
+===== C1 · Consumo habitual =====
+Entradas: P10/P50/P90 = 56/80/104 Wh, referencia = 80
+Hechos del aparato: {}
+Consumo esperado en los próximos 10 min: 80.0 Wh (banda probable 56.0–104.0 Wh).
+Consumo habitual en esta franja: 80.0 Wh. El pronóstico está en el mismo nivel que lo habitual.
+Entradas difusas: exceso = 0.0 %, amplitud de banda = 60.0 %.
+Prioridad de verificación: 20.0/100 (BAJA).
+Reglas difusas activadas:
+  - SI exceso es bajo Y banda es media ENTONCES 20  (fuerza 0.750)
+No se reportaron hechos de aparatos que activen recomendaciones de la CFE. Para atribuir consumo a un aparato se necesitan mediciones por equipo.
+
+Traza:
+Entradas: exceso = 0.00 %, amplitud = 60.00 %
+Grados de pertenencia (exceso): bajo=1.000, medio=0.000, alto=0.000
+Grados de pertenencia (amplitud): estrecha=0.000, media=0.750, amplia=0.000
+Reglas activadas (fuerza = min):
+  SI exceso es bajo Y banda es media ENTONCES prioridad = 20  ->  w = 0.7500
+Promedio ponderado: 15.0000 / 0.7500 = 20.00  ->  prioridad baja
+
+Esperado: 20.00 (baja)  |  Obtenido: 20.00 (baja)  ->  OK
+
+===== C2 · Exceso =====
+Entradas: P10/P50/P90 = 96/120/144 Wh, referencia = 80
+Hechos del aparato: {"aire_acondicionado": {"estado": "encendido", "ocupada": false, "temperatura_ajuste": 22}}
+Consumo esperado en los próximos 10 min: 120.0 Wh (banda probable 96.0–144.0 Wh).
+Consumo habitual en esta franja: 80.0 Wh. El pronóstico está 50.0 % por encima de lo habitual.
+Entradas difusas: exceso = 50.0 %, amplitud de banda = 60.0 %.
+Prioridad de verificación: 55.0/100 (MEDIA).
+Reglas difusas activadas:
+  - SI exceso es medio Y banda es media ENTONCES 55  (fuerza 0.667)
+Acciones de ahorro sugeridas (CFE):
+  1. [CFE-AC-02] Aire acondicionado — Apagar el aire acondicionado al salir del espacio en el que se usa. (activación 1.00). Fuente: CFE (2024). Somos más que ahorro. Guía de consumo responsable, «Consideraciones para aires acondicionados», p. 61.
+  2. [CFE-AC-01] Aire acondicionado — Ajustar el termostato entre 24 y 26 °C; por debajo de 20 °C el compresor trabaja más y consume más energía. (activación 0.50). Fuente: CFE (2024). Somos más que ahorro. Guía de consumo responsable, «Consideraciones para aires acondicionados», p. 60.
+Recomendaciones que requieren confirmación del usuario:
+  - [CFE-AC-03] Aire acondicionado: ¿Hace cuántos días se limpió el filtro del aire acondicionado?
+
+Traza:
+Entradas: exceso = 50.00 %, amplitud = 60.00 %
+Grados de pertenencia (exceso): bajo=0.000, medio=0.667, alto=0.000
+Grados de pertenencia (amplitud): estrecha=0.000, media=0.750, amplia=0.000
+Reglas activadas (fuerza = min):
+  SI exceso es medio Y banda es media ENTONCES prioridad = 55  ->  w = 0.6667
+Promedio ponderado: 36.6667 / 0.6667 = 55.00  ->  prioridad media
+
+Esperado: 55.00 (media)  |  Obtenido: 55.00 (media)  ->  OK
+
+===== C3 · Exceso y banda amplia =====
+Entradas: P10/P50/P90 = 96/144/176 Wh, referencia = 80
+Hechos del aparato: {}
+Consumo esperado en los próximos 10 min: 144.0 Wh (banda probable 96.0–176.0 Wh).
+Consumo habitual en esta franja: 80.0 Wh. El pronóstico está 80.0 % por encima de lo habitual.
+Entradas difusas: exceso = 80.0 %, amplitud de banda = 100.0 %.
+Prioridad de verificación: 91.2/100 (ALTA).
+Reglas difusas activadas:
+  - SI exceso es alto Y banda es media ENTONCES 85  (fuerza 0.250)
+  - SI exceso es alto Y banda es amplia ENTONCES 95  (fuerza 0.400)
+No se reportaron hechos de aparatos que activen recomendaciones de la CFE. Para atribuir consumo a un aparato se necesitan mediciones por equipo.
+
+Traza:
+Entradas: exceso = 80.00 %, amplitud = 100.00 %
+Grados de pertenencia (exceso): bajo=0.000, medio=0.000, alto=1.000
+Grados de pertenencia (amplitud): estrecha=0.000, media=0.250, amplia=0.400
+Reglas activadas (fuerza = min):
+  SI exceso es alto Y banda es media ENTONCES prioridad = 85  ->  w = 0.2500
+  SI exceso es alto Y banda es amplia ENTONCES prioridad = 95  ->  w = 0.4000
+Promedio ponderado: 59.2500 / 0.6500 = 91.15  ->  prioridad alta
+
+Esperado: 91.15 (alta)  |  Obtenido: 91.15 (alta)  ->  OK
+
+===== C4 · Dato desconocido =====
+Entradas: P10/P50/P90 = 96/120/144 Wh, referencia = 80
+Hechos del aparato: {"aire_acondicionado": {"estado": "encendido", "ocupada": "desconocido", "temperatura_ajuste": 22}}
+Consumo esperado en los próximos 10 min: 120.0 Wh (banda probable 96.0–144.0 Wh).
+Consumo habitual en esta franja: 80.0 Wh. El pronóstico está 50.0 % por encima de lo habitual.
+Entradas difusas: exceso = 50.0 %, amplitud de banda = 60.0 %.
+Prioridad de verificación: 55.0/100 (MEDIA).
+Reglas difusas activadas:
+  - SI exceso es medio Y banda es media ENTONCES 55  (fuerza 0.667)
+Acciones de ahorro sugeridas (CFE):
+  1. [CFE-AC-01] Aire acondicionado — Ajustar el termostato entre 24 y 26 °C; por debajo de 20 °C el compresor trabaja más y consume más energía. (activación 0.50). Fuente: CFE (2024). Somos más que ahorro. Guía de consumo responsable, «Consideraciones para aires acondicionados», p. 60.
+Recomendaciones que requieren confirmación del usuario:
+  - [CFE-AC-02] Aire acondicionado: ¿Hay alguien en la habitación donde está encendido el aire acondicionado?
+  - [CFE-AC-03] Aire acondicionado: ¿Hace cuántos días se limpió el filtro del aire acondicionado?
+
+Traza:
+Entradas: exceso = 50.00 %, amplitud = 60.00 %
+Grados de pertenencia (exceso): bajo=0.000, medio=0.667, alto=0.000
+Grados de pertenencia (amplitud): estrecha=0.000, media=0.750, amplia=0.000
+Reglas activadas (fuerza = min):
+  SI exceso es medio Y banda es media ENTONCES prioridad = 55  ->  w = 0.6667
+Promedio ponderado: 36.6667 / 0.6667 = 55.00  ->  prioridad media
+
+Esperado: 55.00 (media)  |  Obtenido: 55.00 (media)  ->  OK
+
+===== C5 · Sin referencia =====
+Entradas: P10/P50/P90 = 96/120/144 Wh, referencia = sin dato
+Hechos del aparato: {}
+Consumo esperado en los próximos 10 min: 120.0 Wh (banda probable 96.0–144.0 Wh).
+Consumo habitual: SIN DATO. Falta la referencia (mediana de la misma franja en los 14 días previos), por lo que la prioridad queda SIN CALCULAR.
+No se reportaron hechos de aparatos que activen recomendaciones de la CFE. Para atribuir consumo a un aparato se necesitan mediciones por equipo.
+
+Esperado: sin calcular  |  Obtenido: sin calcular  ->  OK
+
+===== C6 · Traslape =====
+Entradas: P10/P50/P90 = 96/96/132 Wh, referencia = 80
+Hechos del aparato: {}
+Consumo esperado en los próximos 10 min: 96.0 Wh (banda probable 96.0–132.0 Wh).
+Consumo habitual en esta franja: 80.0 Wh. El pronóstico está 20.0 % por encima de lo habitual.
+Entradas difusas: exceso = 20.0 %, amplitud de banda = 45.0 %.
+Prioridad de verificación: 29.7/100 (BAJA).
+Reglas difusas activadas:
+  - SI exceso es bajo Y banda es estrecha ENTONCES 10  (fuerza 0.500)
+  - SI exceso es bajo Y banda es media ENTONCES 20  (fuerza 0.375)
+  - SI exceso es medio Y banda es estrecha ENTONCES 45  (fuerza 0.333)
+  - SI exceso es medio Y banda es media ENTONCES 55  (fuerza 0.333)
+No se reportaron hechos de aparatos que activen recomendaciones de la CFE. Para atribuir consumo a un aparato se necesitan mediciones por equipo.
+
+Traza:
+Entradas: exceso = 20.00 %, amplitud = 45.00 %
+Grados de pertenencia (exceso): bajo=0.500, medio=0.333, alto=0.000
+Grados de pertenencia (amplitud): estrecha=0.500, media=0.375, amplia=0.000
+Reglas activadas (fuerza = min):
+  SI exceso es bajo Y banda es estrecha ENTONCES prioridad = 10  ->  w = 0.5000
+  SI exceso es bajo Y banda es media ENTONCES prioridad = 20  ->  w = 0.3750
+  SI exceso es medio Y banda es estrecha ENTONCES prioridad = 45  ->  w = 0.3333
+  SI exceso es medio Y banda es media ENTONCES prioridad = 55  ->  w = 0.3333
+Promedio ponderado: 45.8333 / 1.5417 = 29.73  ->  prioridad baja
+
+Esperado: 29.73 (baja)  |  Obtenido: 29.73 (baja)  ->  OK

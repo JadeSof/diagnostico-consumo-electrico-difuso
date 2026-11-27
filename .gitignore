@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+datos/
+fuentes_cfe/
+Proyecto_A_Diagnostico_Consumo_Electrico.pdf

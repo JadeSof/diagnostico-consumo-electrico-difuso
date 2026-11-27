@@ -1,0 +1,69 @@
+===== H1 · Mañana =====
+Corte solicitado: 2016-02-15 06:50:00  |  corte usado: 2016-02-15 06:50:00  (sin cambio)
+Contexto: 144 lecturas consecutivas de 2016-02-14 07:00:00 a 2016-02-15 06:50:00
+Lecturas de la franja objetivo en los 14 días previos: 14/02 50, 13/02 50, 12/02 50, 11/02 30, 10/02 60, 09/02 50, 08/02 40, 07/02 50, 06/02 50, 05/02 50, 04/02 30, 03/02 60, 02/02 50, 01/02 40
+Consumo esperado en los próximos 10 min: 37.6 Wh (banda probable 25.5–52.7 Wh).
+Consumo habitual en esta franja: 50.0 Wh. El pronóstico está 24.7 % por debajo de lo habitual.
+Entradas difusas: exceso = 0.0 %, amplitud de banda = 54.5 %.
+Prioridad de verificación: 17.7/100 (BAJA).
+Reglas difusas activadas:
+  - SI exceso es bajo Y banda es estrecha ENTONCES 10  (fuerza 0.184)
+  - SI exceso es bajo Y banda es media ENTONCES 20  (fuerza 0.612)
+No se reportaron hechos de aparatos que activen recomendaciones de la CFE. Para atribuir consumo a un aparato se necesitan mediciones por equipo.
+Lectura real revelada: 70.0 Wh. Error absoluto Chronos |P50 − real| = 32.4 Wh.
+Pronóstico ingenuo (última lectura = 30.0 Wh): error absoluto = 40.0 Wh.
+
+Traza:
+Entradas: exceso = 0.00 %, amplitud = 54.48 %
+Grados de pertenencia (exceso): bajo=1.000, medio=0.000, alto=0.000
+Grados de pertenencia (amplitud): estrecha=0.184, media=0.612, amplia=0.000
+Reglas activadas (fuerza = min):
+  SI exceso es bajo Y banda es estrecha ENTONCES prioridad = 10  ->  w = 0.1840
+  SI exceso es bajo Y banda es media ENTONCES prioridad = 20  ->  w = 0.6120
+Promedio ponderado: 14.0801 / 0.7960 = 17.69  ->  prioridad baja
+
+===== H2 · Mediodía =====
+Corte solicitado: 2016-03-15 13:50:00  |  corte usado: 2016-03-15 13:50:00  (sin cambio)
+Contexto: 144 lecturas consecutivas de 2016-03-14 14:00:00 a 2016-03-15 13:50:00
+Lecturas de la franja objetivo en los 14 días previos: 14/03 180, 13/03 40, 12/03 110, 11/03 50, 10/03 60, 09/03 70, 08/03 60, 07/03 270, 06/03 80, 05/03 360, 04/03 60, 03/03 70, 02/03 70, 01/03 80
+Consumo esperado en los próximos 10 min: 53.6 Wh (banda probable 40.6–106.2 Wh).
+Consumo habitual en esta franja: 70.0 Wh. El pronóstico está 23.4 % por debajo de lo habitual.
+Entradas difusas: exceso = 0.0 %, amplitud de banda = 93.7 %.
+Prioridad de verificación: 24.0/100 (BAJA).
+Reglas difusas activadas:
+  - SI exceso es bajo Y banda es media ENTONCES 20  (fuerza 0.409)
+  - SI exceso es bajo Y banda es amplia ENTONCES 30  (fuerza 0.273)
+No se reportaron hechos de aparatos que activen recomendaciones de la CFE. Para atribuir consumo a un aparato se necesitan mediciones por equipo.
+Lectura real revelada: 50.0 Wh. Error absoluto Chronos |P50 − real| = 3.6 Wh.
+Pronóstico ingenuo (última lectura = 50.0 Wh): error absoluto = 0.0 Wh.
+
+Traza:
+Entradas: exceso = 0.00 %, amplitud = 93.65 %
+Grados de pertenencia (exceso): bajo=1.000, medio=0.000, alto=0.000
+Grados de pertenencia (amplitud): estrecha=0.000, media=0.409, amplia=0.273
+Reglas activadas (fuerza = min):
+  SI exceso es bajo Y banda es media ENTONCES prioridad = 20  ->  w = 0.4087
+  SI exceso es bajo Y banda es amplia ENTONCES prioridad = 30  ->  w = 0.2730
+Promedio ponderado: 16.3651 / 0.6817 = 24.00  ->  prioridad baja
+
+===== H3 · Tarde =====
+Corte solicitado: 2016-04-15 18:40:00  |  corte usado: 2016-04-15 18:40:00  (sin cambio)
+Contexto: 144 lecturas consecutivas de 2016-04-14 18:50:00 a 2016-04-15 18:40:00
+Lecturas de la franja objetivo en los 14 días previos: 14/04 130, 13/04 320, 12/04 300, 11/04 90, 10/04 120, 09/04 340, 08/04 190, 07/04 90, 06/04 100, 05/04 410, 04/04 120, 03/04 130, 02/04 50, 01/04 50
+Consumo esperado en los próximos 10 min: 111.3 Wh (banda probable 59.7–259.0 Wh).
+Consumo habitual en esta franja: 125.0 Wh. El pronóstico está 11.0 % por debajo de lo habitual.
+Entradas difusas: exceso = 0.0 %, amplitud de banda = 159.5 %.
+Prioridad de verificación: 30.0/100 (BAJA).
+Reglas difusas activadas:
+  - SI exceso es bajo Y banda es amplia ENTONCES 30  (fuerza 1.000)
+No se reportaron hechos de aparatos que activen recomendaciones de la CFE. Para atribuir consumo a un aparato se necesitan mediciones por equipo.
+Lectura real revelada: 100.0 Wh. Error absoluto Chronos |P50 − real| = 11.3 Wh.
+Pronóstico ingenuo (última lectura = 100.0 Wh): error absoluto = 0.0 Wh.
+
+Traza:
+Entradas: exceso = 0.00 %, amplitud = 159.46 %
+Grados de pertenencia (exceso): bajo=1.000, medio=0.000, alto=0.000
+Grados de pertenencia (amplitud): estrecha=0.000, media=0.000, amplia=1.000
+Reglas activadas (fuerza = min):
+  SI exceso es bajo Y banda es amplia ENTONCES prioridad = 30  ->  w = 1.0000
+Promedio ponderado: 30.0000 / 1.0000 = 30.00  ->  prioridad baja
