@@ -5,7 +5,13 @@ Aplicación que pronostica con **Chronos-Bolt Tiny** el consumo agregado de los 
 consumo habitual, calcula una **prioridad de verificación** con un sistema difuso **Sugeno de orden
 cero** y sugiere acciones de ahorro respaldadas por publicaciones de la **CFE**.
 
+Repositorio: https://github.com/JadeSof/diagnostico-consumo-electrico-difuso
+
 El reporte completo está en [REPORTE.md](REPORTE.md).
+
+```powershell
+git clone https://github.com/JadeSof/diagnostico-consumo-electrico-difuso.git
+```
 
 ## Datos y modelo
 

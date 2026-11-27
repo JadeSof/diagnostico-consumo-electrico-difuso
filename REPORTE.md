@@ -5,7 +5,11 @@
 La aplicación pronostica con Chronos-Bolt Tiny el consumo agregado de los electrodomésticos
 (`Appliances`, Wh cada 10 min) en el siguiente intervalo, lo compara con el consumo habitual,
 calcula con un sistema Sugeno de orden cero una prioridad de verificación (0–100) y sugiere acciones
-de ahorro tomadas de publicaciones de la CFE. Las instrucciones para ejecutarla están en
+de ahorro tomadas de publicaciones de la CFE.
+
+**Repositorio:** https://github.com/JadeSof/diagnostico-consumo-electrico-difuso
+
+Las instrucciones para ejecutarla están en
 [README.md](README.md) y toda la evidencia está en la carpeta [resultados/](resultados/).
 
 ---
